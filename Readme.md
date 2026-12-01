@@ -4,7 +4,7 @@
 
 A premium, two-device hospitality service bell designed for boutiques, specialty stores, hotel reception counters, tasting rooms, and customer service desks.
 
-CALL BELL 2.0 transforms a tablet or smartphone into a customer-facing service kiosk while allowing shopkeepers to receive call notifications on a separate handset.
+CALL BELL transforms a tablet or smartphone into a customer-facing service kiosk while allowing shopkeepers to receive call notifications on a separate handset.
 
 Built as a lightweight Progressive Web App (PWA), it combines a customer calling interface, remote notifications, QR-based device pairing, and a dedicated receiver interface.
 
@@ -12,14 +12,14 @@ Built as a lightweight Progressive Web App (PWA), it combines a customer calling
 
 Traditional counter bells require physical hardware and are limited to the counter where they are installed.
 
-CALL BELL 2.0 provides a digital alternative using two connected devices:
+CALL BELL provides a digital alternative using two connected devices:
 
 - **Customer Counter Tablet:** Displays a full-screen service bell that customers can tap when assistance is needed.
 - **Shopkeeper Handset:** Receives service requests through notifications, sound, and vibration.
 
 The system is designed to provide a simple, unobtrusive calling experience for modern hospitality environments.
 
-## What's New in Version 2.0
+## What's New in Version 
 
 ### 1. Hospitality Design System
 
